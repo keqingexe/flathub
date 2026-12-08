@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop-application">
-  <id>io.github.keqingexe.SoraBrowser</id>
+  <id>io.github.keqingexe.Sora-Browser</id>
   <name>Sora Browser</name>
   <summary>Privacy and focus-oriented desktop web browser powered by Rust and Chromium</summary>
   <metadata_license>CC0-1.0</metadata_license>
@@ -21,7 +21,7 @@
       <li>Certificate manager and Chrome Web Store (.crx) extension support</li>
     </ul>
   </description>
-  <launchable type="desktop-id">io.github.keqingexe.SoraBrowser.desktop</launchable>
+  <launchable type="desktop-id">io.github.keqingexe.Sora-Browser.desktop</launchable>
   <url type="homepage">https://github.com/keqingexe/Sora-Browser</url>
   <url type="bugtracker">https://github.com/keqingexe/Sora-Browser/issues</url>
   <screenshots>
